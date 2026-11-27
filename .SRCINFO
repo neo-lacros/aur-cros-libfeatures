@@ -1,0 +1,32 @@
+pkgbase = cros-libfeatures
+	pkgdesc = ChromiumOS feature library (libfeatures)
+	pkgver = 0.0.1
+	pkgrel = 1
+	url = https://chromium.googlesource.com/chromiumos/platform2/+/HEAD/featured
+	arch = x86_64
+	license = BSD-3-Clause
+	makedepends = clang
+	makedepends = cros-common-mk
+	makedepends = git
+	makedepends = gn
+	makedepends = lld
+	makedepends = llvm
+	makedepends = compiler-rt
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = python
+	makedepends = python-jinja
+	depends = cros-libchrome
+	depends = cros-libbrillo
+	depends = cros-system-api
+	depends = dbus
+	depends = glibc
+	depends = openssl
+	depends = protobuf
+	options = !lto
+	source = platform2::git+https://chromium.googlesource.com/chromiumos/platform2.git#branch=main
+	source = 0001-arch-portability.patch
+	sha256sums = SKIP
+	sha256sums = c985d500b1afbf226be89534df6dde3731f60e4ca78c7b142fca22dec2c54a63
+
+pkgname = cros-libfeatures
